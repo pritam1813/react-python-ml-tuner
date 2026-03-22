@@ -8,3 +8,11 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Secrets
+.env
+
+# Data Files (Don't push 500MB datasets to GitHub)
+*.json
+*.jsonl
+data/

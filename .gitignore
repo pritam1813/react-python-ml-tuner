@@ -16,3 +16,6 @@ wheels/
 *.json
 *.jsonl
 data/
+
+# logs
+*.log
